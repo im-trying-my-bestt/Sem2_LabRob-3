@@ -150,7 +150,7 @@ namespace Практична_робота_3
                 arr[i] = arr[i-1];
 
 
-            arr[min[0]-1] = AddRandomRow();
+            arr[min[0]] = AddRandomRow();
 
             return arr;
         }

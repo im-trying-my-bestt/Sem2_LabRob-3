@@ -12,3 +12,4 @@ D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Пр
 D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 3\obj\Debug\net8.0\Практична робота 3.pdb
 D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 3\obj\Debug\net8.0\Практична робота 3.genruntimeconfig.cache
 D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 3\obj\Debug\net8.0\ref\Практична робота 3.dll
+D:\programuvannya\uniproject\2 семемтр 1 курс\Практичні\Практична робота 3\obj\Debug\net8.0\Практична робота 3.sourcelink.json

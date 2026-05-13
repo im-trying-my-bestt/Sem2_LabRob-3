@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Практична робота 3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e24b901adcb3c6555b3288b58450692e560499c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Практична робота 3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Практична робота 3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
